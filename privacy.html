@@ -47,6 +47,14 @@ personal information, financial information or usage information is transmitted 
 stored locally on your device using Apple's SwiftData framework, inside the app's private storage. It is
 protected by your device passcode and iOS file encryption, and optionally by Face ID or Touch ID if you turn
 on the app lock.</p>
+<p><strong>Receipt photos.</strong> If you photograph a receipt or pick one from your
+library, the image is stored on your device alongside your other records and attached
+to that transaction. It is re-encoded on the way in, which shrinks it and removes the
+metadata a photo normally carries — including the location where it was taken. Deleting
+the transaction deletes its photos with it, and you can delete any individual photo at
+any time. Receipt images are never included in the CSV or JSON export, because they
+would make the file enormous; they travel in your device backup instead.</p>
+
 <p>If you have iCloud Backup or encrypted local backups switched on, your device backup will include Milo
 Money's data, as it does for other apps. Those backups are governed by
 <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>, not this one. We have no access to them.</p>
@@ -72,7 +80,17 @@ calculation to run and puts the result into a sentence. It is never the source o
 from a built-in engine instead. No third-party AI service is used, and there are no external AI API keys in
 the app.</p>
 
-<h2>6. Microphone and speech recognition</h2>
+<h2>6. Camera, photos and reading receipts</h2>
+<p>The camera is used only when you tap to photograph a receipt. Milo does not ask for
+access to your photo library at all: choosing an existing photo goes through Apple's
+own picker, which hands over the one image you select and shows the app nothing else.</p>
+<p>When you attach a receipt, Milo reads the text on it to offer to fill in the amount,
+the shop and the date. That happens entirely on your device using Apple's Vision
+framework. The photo is not uploaded anywhere, and what it reads is only ever put into
+fields you have left empty — it never overwrites something you typed, and it tells you
+what it filled in.</p>
+
+<h2>7. Microphone and speech recognition</h2>
 <p>The microphone is used only when you tap it, for Voice Spend Entry or to ask Milo a question out loud.
 Permission is requested at that moment, never at launch, and the app is fully usable by typing if you decline.
 Audio is not recorded to a file, and nothing is stored after the words have been transcribed.</p>
@@ -85,8 +103,9 @@ Audio is not recorded to a file, and nothing is stored after the words have been
   <em>iOS Settings → Privacy &amp; Security</em>. Everything voice does, typing does too.</p>
 </div>
 
-<h2>7. Permissions the app may ask for</h2>
+<h2>8. Permissions the app may ask for</h2>
 <ul>
+  <li><strong>Camera</strong> — only to photograph a receipt, and only when you tap to do it. Optional.</li>
   <li><strong>Microphone &amp; Speech Recognition</strong> — voice entry and spoken questions. Optional.</li>
   <li><strong>Face ID / Touch ID</strong> — to unlock the app if you enable the lock. Biometric data never
       leaves Apple's Secure Enclave and is never seen by the app.</li>
@@ -94,15 +113,15 @@ Audio is not recorded to a file, and nothing is stored after the words have been
 </ul>
 <p>All are off until you turn them on, and declining any of them leaves the rest of the app working normally.</p>
 
-<h2>8. Sharing and selling</h2>
+<h2>9. Sharing and selling</h2>
 <p>We do not sell, rent, share or disclose your information, because we do not have it. No data is shared with
 advertisers, data brokers, analytics providers or anyone else.</p>
 
-<h2>9. Your control over your data</h2>
+<h2>10. Your control over your data</h2>
 <ul>
   <li><strong>Export it</strong> — <code>Settings → Export transactions (CSV)</code> or
       <code>Back everything up (JSON)</code>. These files are created only when you ask, and go wherever you
-      choose in the share sheet.</li>
+      choose in the share sheet. Receipt photos are not included in either.</li>
   <li><strong>Delete it</strong> — <code>Settings → Clear all financial data</code> erases your records, and
       <code>Start completely over</code> resets the app entirely. Deleting the app removes everything.</li>
 </ul>
@@ -111,16 +130,16 @@ device is complete. Rights under GDPR, UK GDPR and CCPA (access, correction, del
 and the right not to have data sold) are satisfied directly by these controls; there is no profile held
 anywhere for us to act on.</p>
 
-<h2>10. Children</h2>
+<h2>11. Children</h2>
 <p>Milo Money is not directed at children under 13 and collects no information from anyone, including
 children.</p>
 
-<h2>11. Changes to this policy</h2>
+<h2>12. Changes to this policy</h2>
 <p>If this policy changes, the updated version will be posted on this page with a new date at the top. If a
 future version of the app ever collects anything at all, that change will be described here clearly and in
 advance, not buried.</p>
 
-<h2>12. Contact</h2>
+<h2>13. Contact</h2>
 <p>Questions about privacy, or anything else: <a href="mailto:amustafa2020@gmail.com">amustafa2020@gmail.com</a>.</p>
 
 </div></section>
