@@ -1,6 +1,6 @@
-# Milo Money — website
+# MoneyCue — website
 
-Marketing, support, how-to and privacy pages for the Milo Money iOS app,
+Marketing, support, how-to and privacy pages for the MoneyCue iOS app,
 served by GitHub Pages from the `main` branch.
 
 **Live:** https://cloudmustafa.github.io/milomoney/
