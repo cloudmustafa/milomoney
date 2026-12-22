@@ -1,4 +1,4 @@
-/* Milo Money — shared styling.
+/* MoneyCue — shared styling.
    The palette is lifted straight from the app's Palette enum so the site and the
    product look like the same thing. */
 
@@ -108,8 +108,9 @@ nav.site a[aria-current="page"] { background: var(--brand); color: #fff; }
 .hero .mark {
   width: 132px; height: 132px; border-radius: 30px;
   box-shadow: 0 22px 60px rgba(15, 169, 138, .32);
-  margin-bottom: 26px;
+  display: block; margin: 0 auto 26px;
 }
+.hero .lede { margin-inline: auto; }
 .gradient-text {
   background: linear-gradient(100deg, var(--brand) 0%, var(--ai) 55%, var(--pink) 100%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
@@ -164,6 +165,12 @@ nav.site a[aria-current="page"] { background: var(--brand); color: #fff; }
 }
 .shots figcaption { margin-top: 11px; font-size: .9rem; color: var(--text-3); text-align: center; }
 
+.shots img, .wide-shot { height: auto; }
+.wide-shot {
+  width: 100%; max-width: 860px; margin-top: 30px; border-radius: 30px;
+  border: 1px solid var(--hairline); box-shadow: var(--shadow);
+}
+
 /* ---------- Price ---------- */
 .price-card {
   max-width: 480px; margin: 0 auto; text-align: center;
@@ -171,7 +178,10 @@ nav.site a[aria-current="page"] { background: var(--brand); color: #fff; }
   border-radius: 28px; padding: 40px 32px; box-shadow: var(--shadow);
 }
 .price { font-size: 3.4rem; font-weight: 800; letter-spacing: -.03em; }
-.price small { font-size: 1rem; font-weight: 600; color: var(--text-3); display: block; margin-top: 4px; }
+.plans .price-card { width: 100%; max-width: none; padding: 30px 22px; }
+.plans .price { font-size: 2.7rem; }
+.card .ticks { margin-top: 8px; }
+.price small { letter-spacing: 0; font-size: 1rem; font-weight: 600; color: var(--text-3); display: block; margin-top: 4px; }
 .ticks { list-style: none; padding: 0; margin: 22px 0 0; text-align: left; }
 .ticks li { padding: 8px 0 8px 30px; position: relative; color: var(--text-2); }
 .ticks li::before {
