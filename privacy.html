@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — MoneyCue</title>
-<meta name="description" content="MoneyCue collects no personal data. Everything stays on your device.">
+<meta name="description" content="MoneyCue collects no personal data. Your records stay on your device and in your own iCloud.">
 <link rel="icon" href="assets/logo.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -24,8 +24,8 @@
   <div class="wrap center">
     <h1>Privacy Policy</h1>
     <p class="lede">The short version: MoneyCue collects nothing about you, has no server to send
-      anything to, and keeps your financial records on your own device.</p>
-    <p class="updated">Last updated 8 August 2026</p>
+      anything to, and keeps your financial records on your own device and in your own iCloud.</p>
+    <p class="updated">Last updated 21 December 2026</p>
   </div>
 </section>
 
@@ -38,34 +38,41 @@ independent developer, contactable at
 
 <h2>2. What we collect</h2>
 <p><strong>Nothing.</strong> MoneyCue has no user accounts, no analytics, no crash-reporting service, no
-advertising identifiers and no third-party SDKs of any kind. There is no server to receive data, so no
-personal information, financial information or usage information is transmitted to us or to anyone else.</p>
+advertising identifiers and no third-party SDKs of any kind. We run no server to receive data, so no
+personal information, financial information or usage information is transmitted to us. Your records can sync through
+your own iCloud, as described in section 3, where we cannot see them.</p>
 <p>We cannot see your balances, your transactions, your questions to MoneyCue, or whether you use the app at all.</p>
 
 <h2>3. What the app stores, and where</h2>
 <p>Everything you enter — transactions, budgets, bills, accounts, savings goals, notes and preferences — is
-stored locally on your device using Apple's SwiftData framework, inside the app's private storage. It is
+stored on your device using Apple's SwiftData framework, inside the app's private storage. It is
 protected by your device passcode and iOS file encryption, and optionally by Face ID or Touch ID if you turn
 on the app lock.</p>
+<p><strong>iCloud sync.</strong> Sync is on by default. While it is on, Apple's iCloud keeps a copy of these records in a
+private database that belongs to your own Apple Account, so your other devices can show them. We cannot access that
+database. You can turn sync off in <code>Settings → Privacy → Sync with iCloud</code>, then close and reopen the app; from
+then on, changes stay on that device. iCloud is governed by
+<a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
 <p><strong>Receipt photos.</strong> If you photograph a receipt or pick one from your
 library, the image is stored on your device alongside your other records and attached
 to that transaction. It is re-encoded on the way in, which shrinks it and removes the
 metadata a photo normally carries — including the location where it was taken. Deleting
 the transaction deletes its photos with it, and you can delete any individual photo at
 any time. Receipt images are never included in the CSV or JSON export, because they
-would make the file enormous; they travel in your device backup instead.</p>
+would make the file enormous; they travel in your device backup, and in your own iCloud if sync is on.</p>
 
-<p>If you have iCloud Backup or encrypted local backups switched on, your device backup will include MoneyCue
-Money's data, as it does for other apps. Those backups are governed by
+<p>If you have iCloud Backup or encrypted local backups switched on, your device backup will include MoneyCue's
+data, as it does for other apps. Those backups are governed by
 <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>, not this one. We have no access to them.</p>
 
 <h2>4. Network activity</h2>
-<p>The app makes no network requests of its own. The only network traffic it causes is:</p>
+<p>The app contacts no server of ours, because there isn't one. The only network traffic it causes is:</p>
 <ul>
-  <li><strong>Apple's App Store / StoreKit</strong>, to fetch the price of the in-app purchase, to process a
-      purchase, and to restore a previous purchase. This is handled entirely by Apple. We never see or
-      receive your payment details — only whether this Apple Account owns the purchase.</li>
-  <li><strong>Apple's speech recognition service</strong>, in the limited case described in section 6.</li>
+  <li><strong>Apple's App Store / StoreKit</strong>, to fetch prices, to process a purchase or
+      subscription, and to restore a previous purchase. This is handled entirely by Apple. We never see or
+      receive your payment details — only whether this Apple Account has an active purchase or subscription.</li>
+  <li><strong>Apple's iCloud</strong>, to sync your records to your own private database, unless you turn sync off.</li>
+  <li><strong>Apple's speech recognition service</strong>, in the limited case described in section 7.</li>
 </ul>
 <p>Notifications are scheduled locally on your device. There is no push server, so no notification passes
 through us.</p>
@@ -120,13 +127,15 @@ advertisers, data brokers, analytics providers or anyone else.</p>
 <h2>10. Your control over your data</h2>
 <ul>
   <li><strong>Export it</strong> — <code>Settings → Export transactions (CSV)</code> or
-      <code>Back everything up (JSON)</code>. These files are created only when you ask, and go wherever you
+      <code>Export a copy of everything (JSON)</code>. These files are created only when you ask, and go wherever you
       choose in the share sheet. Receipt photos are not included in either.</li>
   <li><strong>Delete it</strong> — <code>Settings → Clear all financial data</code> erases your records, and
-      <code>Start completely over</code> resets the app entirely. Deleting the app removes everything.</li>
+      <code>Start completely over</code> resets the app entirely. With sync on, the deletion also
+      syncs to your iCloud. Deleting the app removes the records on that device but not the copy in your own iCloud, so clear
+      your data inside the app first if you want both gone.</li>
 </ul>
-<p>Because your data never reaches us, there is nothing for us to delete on request — deleting it on your
-device is complete. Rights under GDPR, UK GDPR and CCPA (access, correction, deletion, portability,
+<p>Because your data never reaches us, there is nothing for us to delete on request — deleting it in
+the app is all it takes. Rights under GDPR, UK GDPR and CCPA (access, correction, deletion, portability,
 and the right not to have data sold) are satisfied directly by these controls; there is no profile held
 anywhere for us to act on.</p>
 
@@ -147,6 +156,7 @@ advance, not buried.</p>
   <div class="wrap cols">
     <a class="brand" href="index.html"><img src="assets/logo.png" alt=""> MoneyCue</a>
     <span class="spacer"></span>
+    <a href="https://apps.apple.com/us/app/moneycue/id6799239407">App Store</a>
     <a href="how-to.html">How to</a>
     <a href="support.html">Support</a>
     <a href="privacy.html">Privacy</a>
