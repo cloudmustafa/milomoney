@@ -1,23 +1,7 @@
-# MoneyCue — website
+# MoneyCue website — legacy address
 
-Marketing, support, how-to and privacy pages for the MoneyCue iOS app,
-served by GitHub Pages from the `main` branch.
+The official MoneyCue site has moved to **[https://cloudmustafa.github.io/moneycue/](https://cloudmustafa.github.io/moneycue/)**.
 
-**Live:** https://cloudmustafa.github.io/milomoney/
+The active website source is now [cloudmustafa/moneycue](https://github.com/cloudmustafa/moneycue). Make future marketing, how-to, support and privacy changes there.
 
-| Page | Purpose |
-|---|---|
-| `index.html` | Marketing landing page |
-| `how-to.html` | Guide to setting up and using the app |
-| `support.html` | FAQ and support contact — use as the App Store **Support URL** |
-| `privacy.html` | Privacy policy — use as the App Store **Privacy Policy URL** |
-
-Plain static HTML and one stylesheet. No build step and no dependencies:
-edit, commit, push, and the change is live in a minute or two.
-
-`assets/style.css` takes its palette straight from the app's `Palette` enum so the
-site and the product look like the same thing. Both light and dark are designed.
-
-`.nojekyll` stops GitHub running the files through Jekyll, which is unnecessary here.
-
-Contact: amustafa2020@gmail.com
+This repository remains published to preserve older App Store and shared URLs. Its homepage, how-to guide, support FAQ and privacy policy redirect to their matching pages on the new website. Existing page content and assets remain as fallback; the original commit history is preserved here.
